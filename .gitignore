@@ -1,0 +1,6 @@
+# 只保留 index.html，忽略其他文件
+*.png
+demo2.html
+demo260602.html
+demo3.html
+.workbuddy/
